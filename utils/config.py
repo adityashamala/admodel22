@@ -12,14 +12,14 @@ def _load_env_file(path: Path) -> None:
     if not path.exists():
         return
     try:
-        for raw in path.read_text(encoding="utf-8").splitlines():
+        for raw in path.read_text(encoding="utf-8-sig").splitlines():
             line = raw.strip()
             if not line or line.startswith("#") or "=" not in line:
                 continue
             key, value = line.split("=", 1)
             key = key.strip()
             value = value.strip().strip('"').strip("'")
-            if key and key not in os.environ:
+            if key and not os.environ.get(key):
                 os.environ[key] = value
     except Exception:
         pass
@@ -30,14 +30,23 @@ try:
 except Exception:  # python-dotenv may not be installed in some environments
     load_dotenv = None
 
-if load_dotenv:
-    load_dotenv(BASE_DIR / ".env")
-else:
-    _load_env_file(BASE_DIR / ".env")
+
+def _load_dotenv() -> None:
+    env_path = BASE_DIR / ".env"
+    if load_dotenv:
+        load_dotenv(env_path)
+    _load_env_file(env_path)
+
+
+_load_dotenv()
 
 
 def _get_secret(name: str, default: str = "") -> str:
-    # Prefer environment, then Streamlit secrets (if available), then default.
+    # Prefer environment, then .env reload (handles edits after startup), then Streamlit secrets, then default.
+    val = os.getenv(name)
+    if val:
+        return val
+    _load_dotenv()
     val = os.getenv(name)
     if val:
         return val
