@@ -1,0 +1,224 @@
+transaction_id,date,description,category,amount,transaction_type,merchant,payment_method
+TXN-0042,2026-06-08,Coursera - education purchase,Education,42.55,expense,Coursera,Credit Card
+TXN-0080,2026-06-08,City Clinic - healthcare purchase,Healthcare,196.79,expense,City Clinic,Bank Transfer
+TXN-0101,2026-06-08,LinkedIn Learning - education purchase,Education,175.35,expense,LinkedIn Learning,Credit Card
+TXN-0004,2026-06-09,City Clinic - healthcare purchase,Healthcare,200.79,expense,City Clinic,UPI/ACH
+TXN-0163,2026-06-10,Savings Transfer payment,Transfers,343.66,expense,Savings Transfer,Credit Card
+TXN-0089,2026-06-13,Shell Gas - transport purchase,Transport,59.58,expense,Shell Gas,UPI/ACH
+TXN-0199,2026-06-13,Investment Transfer payment,Transfers,182.91,expense,Investment Transfer,Cash
+TXN-0002,2026-06-14,Investment Transfer payment,Transfers,363.82,expense,Investment Transfer,Cash
+TXN-0094,2026-06-14,Metro Transit - transport purchase,Transport,10.2,expense,Metro Transit,Bank Transfer
+TXN-0142,2026-06-14,Amazon - shopping purchase,Shopping,66.12,expense,Amazon,Cash
+TXN-0190,2026-06-15,Shell Gas - transport purchase,Transport,45.13,expense,Shell Gas,UPI/ACH
+TXN-0018,2026-06-16,Steam - entertainment purchase,Entertainment,25.16,expense,Steam,Bank Transfer
+TXN-0092,2026-06-17,Spotify - entertainment purchase,Entertainment,35.27,expense,Spotify,Credit Card
+TXN-0065,2026-06-18,Local Bistro - food purchase,Food,47.37,expense,Local Bistro,Cash
+TXN-0114,2026-06-18,Uber Eats - food purchase,Food,45.2,expense,Uber Eats,Debit Card
+TXN-0201,2026-06-18,Target - shopping purchase,Shopping,203.28,expense,Target,UPI/ACH
+TXN-0210,2026-06-20,Chipotle - food purchase,Food,69.01,expense,Chipotle,Cash
+TXN-0141,2026-06-21,Whole Foods Market - food purchase,Food,20.16,expense,Whole Foods Market,Debit Card
+TXN-0056,2026-06-22,Uber - transport purchase,Transport,16.13,expense,Uber,UPI/ACH
+TXN-0062,2026-06-22,Starbucks - food purchase,Food,35.86,expense,Starbucks,Debit Card
+TXN-0019,2026-06-23,Uber Eats - food purchase,Food,39.87,expense,Uber Eats,Bank Transfer
+TXN-0049,2026-06-23,Shell Gas - transport purchase,Transport,9.82,expense,Shell Gas,Debit Card
+TXN-0043,2026-06-24,Chipotle - food purchase,Food,14.03,expense,Chipotle,Debit Card
+TXN-0180,2026-06-26,Netflix - entertainment purchase,Entertainment,57.97,expense,Netflix,Credit Card
+TXN-0191,2026-06-26,AMC Theatres - entertainment purchase,Entertainment,84.89,expense,AMC Theatres,Cash
+TXN-0140,2026-06-28,Investment Transfer payment,Transfers,433.01,expense,Investment Transfer,Cash
+TXN-0035,2026-06-29,Whole Foods Market - food purchase,Food,37.26,expense,Whole Foods Market,Cash
+TXN-0001,2026-06-30,LinkedIn Learning - education purchase,Education,87.41,expense,LinkedIn Learning,Cash
+TXN-0054,2026-07-01,Lyft - transport purchase,Transport,19.97,expense,Lyft,Credit Card
+TXN-SAL-006,2026-07-02,Monthly salary deposit,Salary,4819.07,income,Acme Corp Payroll,Bank Transfer
+TXN-0006,2026-07-03,Uber - transport purchase,Transport,55.97,expense,Uber,Bank Transfer
+TXN-0186,2026-07-03,City Clinic - healthcare purchase,Healthcare,82.22,expense,City Clinic,Bank Transfer
+TXN-0149,2026-07-04,Misc Service - other purchase,Other,98.22,expense,Misc Service,Cash
+TXN-0179,2026-07-07,Vision Center - healthcare purchase,Healthcare,203.83,expense,Vision Center,UPI/ACH
+TXN-0193,2026-07-07,Lyft - transport purchase,Transport,59.26,expense,Lyft,Bank Transfer
+TXN-0208,2026-07-07,Uber Eats - food purchase,Food,24.14,expense,Uber Eats,Debit Card
+TXN-0064,2026-07-08,IKEA - shopping purchase,Shopping,44.63,expense,IKEA,Cash
+TXN-0150,2026-07-08,Coursera - education purchase,Education,121.01,expense,Coursera,Bank Transfer
+TXN-0171,2026-07-08,Starbucks - food purchase,Food,72.24,expense,Starbucks,Credit Card
+TXN-0036,2026-07-09,Apple Store - shopping purchase,Shopping,98.75,expense,Apple Store,Cash
+TXN-0175,2026-07-10,City Utilities payment,Bills,299.0,expense,City Utilities,Cash
+TXN-0075,2026-07-12,Uber - transport purchase,Transport,6.19,expense,Uber,Cash
+TXN-0137,2026-07-12,Starbucks - food purchase,Food,47.61,expense,Starbucks,Debit Card
+TXN-0051,2026-07-13,Misc Service - other purchase,Other,86.97,expense,Misc Service,UPI/ACH
+TXN-0194,2026-07-13,City Clinic - healthcare purchase,Healthcare,238.77,expense,City Clinic,Bank Transfer
+TXN-0021,2026-07-14,Lyft - transport purchase,Transport,50.8,expense,Lyft,Cash
+TXN-0059,2026-07-16,City Clinic - healthcare purchase,Healthcare,185.48,expense,City Clinic,Debit Card
+TXN-0181,2026-07-16,Misc Service - other purchase,Other,23.17,expense,Misc Service,Debit Card
+TXN-0076,2026-07-17,Investment Transfer payment,Transfers,453.27,expense,Investment Transfer,Credit Card
+TXN-0154,2026-07-17,Parking Garage - transport purchase,Transport,40.18,expense,Parking Garage,Bank Transfer
+TXN-0091,2026-07-18,Savings Transfer payment,Transfers,452.05,expense,Savings Transfer,UPI/ACH
+TXN-0122,2026-07-18,Apple Store - shopping purchase,Shopping,123.81,expense,Apple Store,UPI/ACH
+TXN-0214,2026-07-18,Amazon - shopping purchase,Shopping,189.13,expense,Amazon,Cash
+TXN-0016,2026-07-19,Dental Care - healthcare purchase,Healthcare,242.53,expense,Dental Care,Cash
+TXN-0032,2026-07-19,Water Board payment,Bills,145.5,expense,Water Board,Debit Card
+TXN-0081,2026-07-19,Uber Eats - food purchase,Food,69.37,expense,Uber Eats,UPI/ACH
+TXN-0037,2026-07-20,Investment Transfer payment,Transfers,155.27,expense,Investment Transfer,UPI/ACH
+TXN-0134,2026-07-20,Target - shopping purchase,Shopping,46.49,expense,Target,Cash
+TXN-0111,2026-07-21,Nike Store - shopping purchase,Shopping,115.16,expense,Nike Store,Cash
+TXN-0047,2026-07-25,Metro Transit - transport purchase,Transport,25.96,expense,Metro Transit,Bank Transfer
+TXN-0115,2026-07-27,Rent Payment payment,Bills,299.0,expense,Rent Payment,UPI/ACH
+TXN-0148,2026-07-27,Investment Transfer payment,Transfers,456.19,expense,Investment Transfer,Credit Card
+TXN-0086,2026-07-31,Amazon - shopping purchase,Shopping,120.59,expense,Amazon,Bank Transfer
+TXN-0020,2026-08-01,Apple Store - shopping purchase,Shopping,152.31,expense,Apple Store,UPI/ACH
+TXN-0038,2026-08-01,Starbucks - food purchase,Food,26.85,expense,Starbucks,Bank Transfer
+TXN-0138,2026-08-01,Comcast payment,Bills,145.5,expense,Comcast,UPI/ACH
+TXN-0161,2026-08-01,Misc Service - other purchase,Other,62.9,expense,Misc Service,Bank Transfer
+TXN-0172,2026-08-02,Bookstore - education purchase,Education,112.96,expense,Bookstore,Cash
+TXN-0017,2026-08-03,Amazon - shopping purchase,Shopping,90.94,expense,Amazon,Credit Card
+TXN-0132,2026-08-03,Nike Store - shopping purchase,Shopping,44.49,expense,Nike Store,UPI/ACH
+TXN-SAL-005,2026-08-03,Monthly salary deposit,Salary,4852.16,income,Acme Corp Payroll,Bank Transfer
+TXN-0113,2026-08-04,Target - shopping purchase,Shopping,204.59,expense,Target,Debit Card
+TXN-0170,2026-08-05,Starbucks - food purchase,Food,70.71,expense,Starbucks,Bank Transfer
+TXN-0012,2026-08-06,Misc Service - other purchase,Other,108.24,expense,Misc Service,Bank Transfer
+TXN-0034,2026-08-07,Concert Hall - entertainment purchase,Entertainment,34.32,expense,Concert Hall,Debit Card
+TXN-0088,2026-08-07,Starbucks - food purchase,Food,11.01,expense,Starbucks,UPI/ACH
+TXN-0050,2026-08-09,Uber Eats - food purchase,Food,72.45,expense,Uber Eats,UPI/ACH
+TXN-0182,2026-08-09,Local Bistro - food purchase,Food,13.88,expense,Local Bistro,Cash
+TXN-0052,2026-08-10,Amazon - shopping purchase,Shopping,213.68,expense,Amazon,UPI/ACH
+TXN-0030,2026-08-14,Starbucks - food purchase,Food,15.67,expense,Starbucks,Cash
+TXN-0057,2026-08-14,Apple Store - shopping purchase,Shopping,133.74,expense,Apple Store,Bank Transfer
+TXN-0028,2026-08-15,Dental Care - healthcare purchase,Healthcare,199.57,expense,Dental Care,Debit Card
+TXN-0212,2026-08-15,Chipotle - food purchase,Food,11.46,expense,Chipotle,UPI/ACH
+TXN-0125,2026-08-16,Parking Garage - transport purchase,Transport,28.42,expense,Parking Garage,Debit Card
+TXN-0124,2026-08-17,Comcast payment,Bills,167.9,expense,Comcast,Credit Card
+TXN-0072,2026-08-18,Gift Shop - other purchase,Other,72.89,expense,Gift Shop,Bank Transfer
+TXN-0095,2026-08-18,Dental Care - healthcare purchase,Healthcare,80.37,expense,Dental Care,Bank Transfer
+TXN-0139,2026-08-18,Apple Store - shopping purchase,Shopping,118.43,expense,Apple Store,Bank Transfer
+TXN-0162,2026-08-18,Nike Store - shopping purchase,Shopping,124.76,expense,Nike Store,Cash
+TXN-0206,2026-08-20,Water Board payment,Bills,210.0,expense,Water Board,Debit Card
+TXN-0166,2026-08-21,City Clinic - healthcare purchase,Healthcare,66.55,expense,City Clinic,Bank Transfer
+TXN-0174,2026-08-21,ATM Withdrawal - other purchase,Other,37.87,expense,ATM Withdrawal,Bank Transfer
+TXN-0029,2026-08-22,Metro Transit - transport purchase,Transport,36.28,expense,Metro Transit,Debit Card
+TXN-0068,2026-08-23,City Utilities payment,Bills,47.07,expense,City Utilities,Debit Card
+TXN-0108,2026-08-24,Vision Center - healthcare purchase,Healthcare,189.97,expense,Vision Center,Cash
+TXN-0085,2026-08-25,Amazon - shopping purchase,Shopping,210.34,expense,Amazon,Bank Transfer
+TXN-0146,2026-08-25,Savings Transfer payment,Transfers,73.38,expense,Savings Transfer,Bank Transfer
+TXN-0185,2026-08-25,Amazon - shopping purchase,Shopping,199.17,expense,Amazon,Cash
+TXN-0067,2026-08-26,Rent Payment payment,Bills,147.53,expense,Rent Payment,Credit Card
+TXN-0103,2026-08-27,Whole Foods Market - food purchase,Food,23.39,expense,Whole Foods Market,Bank Transfer
+TXN-0157,2026-08-29,Amazon - shopping purchase,Shopping,90.34,expense,Amazon,Bank Transfer
+TXN-0097,2026-08-30,Chipotle - food purchase,Food,63.68,expense,Chipotle,Credit Card
+TXN-SAL-004,2026-09-01,Monthly salary deposit,Salary,5206.02,income,Acme Corp Payroll,Bank Transfer
+TXN-0077,2026-09-02,Chipotle - food purchase,Food,45.12,expense,Chipotle,Cash
+TXN-0178,2026-09-02,AMC Theatres - entertainment purchase,Entertainment,51.81,expense,AMC Theatres,UPI/ACH
+TXN-0005,2026-09-03,Starbucks - food purchase,Food,38.18,expense,Starbucks,Bank Transfer
+TXN-0071,2026-09-04,Spotify - entertainment purchase,Entertainment,49.26,expense,Spotify,Bank Transfer
+TXN-0102,2026-09-09,AMC Theatres - entertainment purchase,Entertainment,21.51,expense,AMC Theatres,Cash
+TXN-0014,2026-09-10,AMC Theatres - entertainment purchase,Entertainment,13.5,expense,AMC Theatres,Debit Card
+TXN-0167,2026-09-10,Water Board payment,Bills,306.82,expense,Water Board,Bank Transfer
+TXN-0026,2026-09-13,Uber Eats - food purchase,Food,8.49,expense,Uber Eats,Bank Transfer
+TXN-0126,2026-09-14,Verizon payment,Bills,120.0,expense,Verizon,Debit Card
+TXN-0116,2026-09-17,Whole Foods Market - food purchase,Food,36.08,expense,Whole Foods Market,Debit Card
+TXN-0039,2026-09-18,Nike Store - shopping purchase,Shopping,150.69,expense,Nike Store,UPI/ACH
+TXN-0105,2026-09-19,Uber Eats - food purchase,Food,41.92,expense,Uber Eats,Credit Card
+TXN-0055,2026-09-20,Starbucks - food purchase,Food,68.47,expense,Starbucks,UPI/ACH
+TXN-0164,2026-09-20,Udemy - education purchase,Education,102.9,expense,Udemy,UPI/ACH
+TXN-0128,2026-09-21,Apple Store - shopping purchase,Shopping,167.93,expense,Apple Store,UPI/ACH
+TXN-0003,2026-09-22,Uber Eats - food purchase,Food,73.37,expense,Uber Eats,Bank Transfer
+TXN-0127,2026-09-22,Parking Garage - transport purchase,Transport,18.63,expense,Parking Garage,UPI/ACH
+TXN-0117,2026-09-23,Gift Shop - other purchase,Other,75.56,expense,Gift Shop,Cash
+TXN-0131,2026-09-23,Uber Eats - food purchase,Food,63.25,expense,Uber Eats,Cash
+TXN-0048,2026-09-24,Amazon - shopping purchase,Shopping,144.21,expense,Amazon,Debit Card
+TXN-0058,2026-09-24,Uber Eats - food purchase,Food,65.39,expense,Uber Eats,UPI/ACH
+TXN-0168,2026-09-24,Chipotle - food purchase,Food,49.16,expense,Chipotle,Bank Transfer
+TXN-0198,2026-09-26,Uber Eats - food purchase,Food,38.44,expense,Uber Eats,Bank Transfer
+TXN-0099,2026-09-27,City Utilities payment,Bills,145.5,expense,City Utilities,UPI/ACH
+TXN-0110,2026-09-29,Gift Shop - other purchase,Other,53.73,expense,Gift Shop,UPI/ACH
+TXN-0158,2026-09-30,Metro Transit - transport purchase,Transport,23.01,expense,Metro Transit,Cash
+TXN-0119,2026-10-01,Steam - entertainment purchase,Entertainment,72.78,expense,Steam,Cash
+TXN-0184,2026-10-01,LinkedIn Learning - education purchase,Education,125.75,expense,LinkedIn Learning,UPI/ACH
+TXN-0189,2026-10-01,Misc Service - other purchase,Other,58.17,expense,Misc Service,Bank Transfer
+TXN-0207,2026-10-01,Chipotle - food purchase,Food,68.1,expense,Chipotle,Bank Transfer
+TXN-SAL-003,2026-10-01,Monthly salary deposit,Salary,4883.72,income,Acme Corp Payroll,Bank Transfer
+TXN-0013,2026-10-02,Bookstore - education purchase,Education,47.12,expense,Bookstore,Credit Card
+TXN-0069,2026-10-03,ATM Withdrawal - other purchase,Other,63.05,expense,ATM Withdrawal,Debit Card
+TXN-0093,2026-10-03,Udemy - education purchase,Education,124.17,expense,Udemy,Credit Card
+TXN-0118,2026-10-03,ATM Withdrawal - other purchase,Other,98.48,expense,ATM Withdrawal,Debit Card
+TXN-0144,2026-10-05,Chipotle - food purchase,Food,33.03,expense,Chipotle,Credit Card
+TXN-0156,2026-10-05,Concert Hall - entertainment purchase,Entertainment,43.35,expense,Concert Hall,Bank Transfer
+TXN-0046,2026-10-06,Local Bistro - food purchase,Food,54.65,expense,Local Bistro,UPI/ACH
+TXN-0204,2026-10-06,Nike Store - shopping purchase,Shopping,186.56,expense,Nike Store,Bank Transfer
+TXN-0130,2026-10-07,Chipotle - food purchase,Food,47.83,expense,Chipotle,UPI/ACH
+TXN-0143,2026-10-07,Water Board payment,Bills,120.0,expense,Water Board,Credit Card
+TXN-0061,2026-10-08,Water Board payment,Bills,299.0,expense,Water Board,Credit Card
+TXN-0133,2026-10-09,Misc Service - other purchase,Other,28.21,expense,Misc Service,UPI/ACH
+TXN-0213,2026-10-09,Water Board payment,Bills,288.46,expense,Water Board,Credit Card
+TXN-0033,2026-10-10,Comcast payment,Bills,211.61,expense,Comcast,Bank Transfer
+TXN-0153,2026-10-10,Friend Transfer payment,Transfers,258.26,expense,Friend Transfer,UPI/ACH
+TXN-0078,2026-10-11,Whole Foods Market - food purchase,Food,53.04,expense,Whole Foods Market,Debit Card
+TXN-0165,2026-10-11,City Utilities payment,Bills,129.33,expense,City Utilities,Debit Card
+TXN-0160,2026-10-12,Target - shopping purchase,Shopping,209.52,expense,Target,UPI/ACH
+TXN-0197,2026-10-12,Water Board payment,Bills,252.69,expense,Water Board,Debit Card
+TXN-0104,2026-10-15,Local Bistro - food purchase,Food,53.4,expense,Local Bistro,Bank Transfer
+TXN-0121,2026-10-15,Investment Transfer payment,Transfers,408.57,expense,Investment Transfer,UPI/ACH
+TXN-0152,2026-10-15,Netflix - entertainment purchase,Entertainment,51.14,expense,Netflix,UPI/ACH
+TXN-0024,2026-10-16,Uber - transport purchase,Transport,20.86,expense,Uber,Debit Card
+TXN-0044,2026-10-16,Vision Center - healthcare purchase,Healthcare,126.23,expense,Vision Center,Credit Card
+TXN-0040,2026-10-18,Spotify - entertainment purchase,Entertainment,72.71,expense,Spotify,Credit Card
+TXN-0202,2026-10-18,Bookstore - education purchase,Education,33.25,expense,Bookstore,Credit Card
+TXN-0173,2026-10-20,Coursera - education purchase,Education,146.19,expense,Coursera,Credit Card
+TXN-0135,2026-10-21,Local Bistro - food purchase,Food,9.42,expense,Local Bistro,Cash
+TXN-0008,2026-10-22,Metro Transit - transport purchase,Transport,17.5,expense,Metro Transit,Debit Card
+TXN-0070,2026-10-22,Bookstore - education purchase,Education,28.65,expense,Bookstore,Credit Card
+TXN-0151,2026-10-22,Bookstore - education purchase,Education,37.2,expense,Bookstore,Debit Card
+TXN-0022,2026-10-23,Health Insurance - healthcare purchase,Healthcare,91.84,expense,Health Insurance,UPI/ACH
+TXN-0045,2026-10-23,Uber Eats - food purchase,Food,41.57,expense,Uber Eats,Cash
+TXN-0083,2026-10-24,AMC Theatres - entertainment purchase,Entertainment,39.67,expense,AMC Theatres,Cash
+TXN-0053,2026-10-25,LinkedIn Learning - education purchase,Education,133.29,expense,LinkedIn Learning,Debit Card
+TXN-0084,2026-10-26,Savings Transfer payment,Transfers,413.71,expense,Savings Transfer,Debit Card
+TXN-0188,2026-10-26,Whole Foods Market - food purchase,Food,17.9,expense,Whole Foods Market,UPI/ACH
+TXN-0009,2026-10-27,Concert Hall - entertainment purchase,Entertainment,15.11,expense,Concert Hall,Bank Transfer
+TXN-0027,2026-10-27,Coursera - education purchase,Education,124.7,expense,Coursera,Cash
+TXN-0082,2026-10-28,Amazon - shopping purchase,Shopping,22.67,expense,Amazon,Credit Card
+TXN-0087,2026-10-29,IKEA - shopping purchase,Shopping,206.89,expense,IKEA,Credit Card
+TXN-0120,2026-10-29,Local Bistro - food purchase,Food,15.31,expense,Local Bistro,Cash
+TXN-0066,2026-10-30,Chipotle - food purchase,Food,69.98,expense,Chipotle,Credit Card
+TXN-0136,2026-10-30,Whole Foods Market - food purchase,Food,19.7,expense,Whole Foods Market,UPI/ACH
+TXN-0107,2026-10-31,Uber Eats - food purchase,Food,61.88,expense,Uber Eats,Debit Card
+TXN-0010,2026-11-01,Savings Transfer payment,Transfers,334.25,expense,Savings Transfer,Debit Card
+TXN-0100,2026-11-01,Whole Foods Market - food purchase,Food,28.79,expense,Whole Foods Market,UPI/ACH
+TXN-0177,2026-11-01,Rent Payment payment,Bills,217.45,expense,Rent Payment,UPI/ACH
+TXN-0147,2026-11-02,Misc Service - other purchase,Other,20.9,expense,Misc Service,UPI/ACH
+TXN-0060,2026-11-03,Uber - transport purchase,Transport,39.5,expense,Uber,Bank Transfer
+TXN-0098,2026-11-03,Whole Foods Market - food purchase,Food,20.01,expense,Whole Foods Market,Cash
+TXN-SAL-002,2026-11-03,Monthly salary deposit,Salary,4965.02,income,Acme Corp Payroll,Bank Transfer
+TXN-0023,2026-11-04,Savings Transfer payment,Transfers,412.14,expense,Savings Transfer,Credit Card
+TXN-0129,2026-11-04,LinkedIn Learning - education purchase,Education,32.37,expense,LinkedIn Learning,UPI/ACH
+TXN-0200,2026-11-04,Shell Gas - transport purchase,Transport,29.33,expense,Shell Gas,Cash
+TXN-0203,2026-11-04,Misc Service - other purchase,Other,106.71,expense,Misc Service,Debit Card
+TXN-0041,2026-11-05,Water Board payment,Bills,79.99,expense,Water Board,Credit Card
+TXN-0063,2026-11-06,Starbucks - food purchase,Food,41.1,expense,Starbucks,UPI/ACH
+TXN-ANOM-003,2026-11-06,Unusually large healthcare charge,Healthcare,1350.0,expense,City Clinic,Debit Card
+TXN-0195,2026-11-07,Uber Eats - food purchase,Food,64.99,expense,Uber Eats,Bank Transfer
+TXN-0007,2026-11-09,City Utilities payment,Bills,295.06,expense,City Utilities,UPI/ACH
+TXN-0015,2026-11-10,Uber Eats - food purchase,Food,53.76,expense,Uber Eats,Credit Card
+TXN-0109,2026-11-10,Local Bistro - food purchase,Food,16.29,expense,Local Bistro,UPI/ACH
+TXN-0145,2026-11-10,Netflix - entertainment purchase,Entertainment,18.13,expense,Netflix,Credit Card
+TXN-0073,2026-11-11,Concert Hall - entertainment purchase,Entertainment,31.36,expense,Concert Hall,Debit Card
+TXN-0159,2026-11-11,Shell Gas - transport purchase,Transport,42.72,expense,Shell Gas,Debit Card
+TXN-0155,2026-11-12,IKEA - shopping purchase,Shopping,43.65,expense,IKEA,UPI/ACH
+TXN-0183,2026-11-12,Water Board payment,Bills,169.77,expense,Water Board,UPI/ACH
+TXN-0112,2026-11-13,Verizon payment,Bills,336.24,expense,Verizon,Bank Transfer
+TXN-0031,2026-11-15,Water Board payment,Bills,186.04,expense,Water Board,Cash
+TXN-0211,2026-11-15,City Utilities payment,Bills,51.21,expense,City Utilities,Credit Card
+TXN-0079,2026-11-17,Nike Store - shopping purchase,Shopping,150.18,expense,Nike Store,Debit Card
+TXN-0123,2026-11-18,Water Board payment,Bills,120.0,expense,Water Board,UPI/ACH
+TXN-0176,2026-11-18,Rent Payment payment,Bills,120.0,expense,Rent Payment,Debit Card
+TXN-0096,2026-11-19,Gift Shop - other purchase,Other,36.51,expense,Gift Shop,Cash
+TXN-ANOM-001,2026-11-22,Unusual high-value electronics purchase,Shopping,2499.99,expense,Apple Store,Credit Card
+TXN-0011,2026-11-23,Dental Care - healthcare purchase,Healthcare,101.54,expense,Dental Care,Debit Card
+TXN-0187,2026-11-23,Lyft - transport purchase,Transport,22.29,expense,Lyft,Credit Card
+TXN-0209,2026-11-23,Local Bistro - food purchase,Food,60.04,expense,Local Bistro,UPI/ACH
+TXN-0192,2026-11-24,Udemy - education purchase,Education,94.1,expense,Udemy,UPI/ACH
+TXN-0074,2026-11-25,Nike Store - shopping purchase,Shopping,121.74,expense,Nike Store,Debit Card
+TXN-0205,2026-11-25,Starbucks - food purchase,Food,74.94,expense,Starbucks,Bank Transfer
+TXN-0090,2026-11-26,Savings Transfer payment,Transfers,386.87,expense,Savings Transfer,Bank Transfer
+TXN-0106,2026-11-28,Verizon payment,Bills,210.0,expense,Verizon,Cash
+TXN-0025,2026-11-29,City Utilities payment,Bills,120.0,expense,City Utilities,UPI/ACH
+TXN-ANOM-002,2026-11-29,Unusual late-night transfer,Transfers,1800.0,expense,Unknown Transfer Recipient,Bank Transfer
+TXN-0196,2026-12-01,Rent Payment payment,Bills,210.0,expense,Rent Payment,Bank Transfer
+TXN-SAL-001,2026-12-03,Monthly salary deposit,Salary,4866.8,income,Acme Corp Payroll,Bank Transfer
+TXN-0169,2026-12-04,Chipotle - food purchase,Food,56.62,expense,Chipotle,Bank Transfer
